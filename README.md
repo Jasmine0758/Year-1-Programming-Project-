@@ -54,7 +54,7 @@ Two things to check here:
 npx http-server -p 8000
 ```
    The first time you run this, `npx` will say that it needs to install the `http-server` package and ask you to confirm. Type `y` and press Enter. The server is not part of the game; it is a separate tool that `npx` downloads for you, which is why it asks first. This needs an internet connection the first time, and it is remembered afterwards, so you won't be asked again.
-3. **Open `http://localhost:8000` in your browser.** This is the same address as in Option A.
+3. **Open `http://localhost:8000` in your browser.** 
 4. **Stop the server** with `Ctrl + C` when you're done.
 
 
