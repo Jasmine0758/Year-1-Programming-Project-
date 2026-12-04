@@ -40,13 +40,13 @@ Two things to check here:
 `p5.sound.js` (the non-minified version) is optional. `index.html` uses `p5.sound.min.js`.
 
 
-### Option B: VS Code Live Server
+### Option A: VS Code Live Server
  
 1. Install the **Live Server** extension in VS Code, if you haven't already. It provides the local server so you don't need a terminal.
 2. Open the project folder in VS Code with *File → Open Folder*. Live Server serves the folder you opened, so assets can be found.
 3. Right-click `index.html` and choose **Open with Live Server**. It opens the game in your browser and reloads it automatically whenever you save a file, which is handy while developing.
  
-### Option C: Node.js
+### Option B: Node.js
  
 1. **Open a terminal in the project folder.** The server serves the folder it is started in, so the game files and assets must be inside it.
 2. **Start the server:**
